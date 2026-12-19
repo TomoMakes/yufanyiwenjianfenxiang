@@ -17,3 +17,6 @@
 - `ニル アドミラリの天秤 色ドリ撫子_润色版.sqlite`
 - `月影の鎖 -錯乱パラノイア-_润色版.sqlite`
 - `大正メビウスライン 大全.sqlite`
+- `DistortedCode ―生者の残り香―.sqlite`
+- `死神と少女.sqlite`
+- `闇色の魔珠.sqlite`
