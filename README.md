@@ -16,3 +16,4 @@
 - `Sullyland Nursery Rhyme_润色版.sqlite`
 - `ニル アドミラリの天秤 色ドリ撫子_润色版.sqlite`
 - `月影の鎖 -錯乱パラノイア-_润色版.sqlite`
+- `大正メビウスライン 大全.sqlite`
