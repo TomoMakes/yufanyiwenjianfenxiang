@@ -20,3 +20,4 @@
 - `DistortedCode ―生者の残り香―.sqlite`
 - `死神と少女.sqlite`
 - `闇色の魔珠.sqlite`
+- `薄桜鬼異聞 ベレジンスキーの魔女_润色版.sqlite`
